@@ -145,4 +145,6 @@
     <changefreq>yearly</changefreq>
     <priority>0.3</priority>
   </url>
+  <url><loc>https://javi7899.github.io/armonia-web/guia.html</loc></url>
+  <url><loc>https://javi7899.github.io/armonia-web/en/guide.html</loc></url>
 </urlset>
